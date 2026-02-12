@@ -1,3 +1,6 @@
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/b5346b8f-4042-4576-8e61-c462172c748e" />
+
 QUENNE Stacked Intelligence – Orbital Star Ring Smart City
 
 https://img.shields.io/badge/License-CC_BY--SA_4.0-lightgrey.svg
